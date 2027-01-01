@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haenchenmarkus.github.io/sitemap.xml
